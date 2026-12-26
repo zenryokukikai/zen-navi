@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZEN-NAVI プライバシーポリシー</title><style>
+body{font:16px/1.9 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;color:#1d2733;max-width:680px;margin:0 auto;padding:40px 22px 64px}
+h1{font-size:24px;line-height:1.5}h2{font-size:18px;margin:36px 0 8px}li{margin:6px 0}ul{padding-left:22px}a{color:#b5432a;overflow-wrap:anywhere}
+</style></head><body>
+<h1>ZEN-NAVI プライバシーポリシー</h1>
+<p>最終更新日：2026年12月27日</p>
+<p>ZEN-NAVI は、見ているサイトを AI アバターが声と文字で案内する Chrome 拡張機能です。このページでは、Chrome ウェブストアで配布する ZEN-NAVI が、利用者のデータをどう扱うかを説明します。</p>
+<h2>扱うデータと使い道</h2>
+<p>次のデータを、サイトの案内、質問への回答、利用者に頼まれたページの操作のためだけに使います。</p>
+<ul>
+<li><b>見ているページの情報</b>：案内を始めたタブの URL、題名、文章、リンク、画面の画像、入力欄の中身。案内のために、同じサイトのほかのページも読むことがあります。</li>
+<li><b>質問と頼みごと</b>：入力した文と、声を文字にしたもの。予約などのために利用者が伝えた名前や電話番号なども含みます。</li>
+<li><b>音声</b>：マイクを使うときの声。</li>
+<li><b>API キーと設定</b>：利用者が入力した AI の API キー、選んだ AI とモデル、アバター、表示位置、同意の記録。</li>
+</ul>
+<p>案内は、利用者が ZEN-NAVI のアイコンを押したタブで始まり、しまうまで続きます。操作中に新しいタブが開いたときは、そのタブに移ります。案内していないタブの内容は、AI に送りません。</p>
+<p>パスワード欄とカード番号欄だと判別できた入力欄の中身は、文字としては送りません。ただし、画面の画像には表示中の内容が写ります。見せたくない情報があるページでは、使わないでください。</p>
+<h2>データの送り先</h2>
+<ul>
+<li><b>利用者が選んだ AI の会社</b>（OpenAI、Anthropic、Google、OpenRouter のうち 1 社）：ページの情報、質問、頼みごと、会話の内容を、利用者の API キーを使って直接送ります。Web での検索も、この会社の機能を使います。OpenRouter を選ぶと、OpenRouter を通して、モデルを提供する会社にも送られます。</li>
+<li><b>Google</b>：マイクを使うとき、声を文字にするために、Chrome の音声認識を通して音声を送ります。Google 検索を頼まれたときは、検索の言葉を送ります。</li>
+<li><b>見ているサイト</b>：頼まれた入力や送信を行うと、その内容がサイトに送られます。</li>
+<li><b>アバターと声のデータの配布元</b>（GitHub、全力機械株式会社の配布サーバー）：初めて使うときなどに、データをダウンロードします。ページの内容や質問は送りませんが、通信のために IP アドレスなどが伝わります。</li>
+</ul>
+<p>送った先でのデータの扱いは、それぞれの会社の規約とプライバシーポリシーに従います。通信はすべて HTTPS で行います。ただし、見ているサイト自体が HTTPS に対応していない場合、そのサイトとの通信は除きます。</p>
+<h2>開発者が受け取るデータ</h2>
+<p>ページの情報、質問、音声、API キー、設定を、開発者のサーバーに送ったり保存したりすることはありません。利用状況の計測もしていません。</p>
+<h2>保存と削除</h2>
+<ul>
+<li>API キーは、暗号化して、お使いの Chrome の中だけに保存します。設定画面の「キーを消す」で消せます。</li>
+<li>会話の内容とページの情報は、案内の間だけメモリーに置き、しまうと消えます。</li>
+<li>設定と、ダウンロードしたアバターや声のデータは、Chrome の中に保存します。ZEN-NAVI を Chrome から削除すると消えます。</li>
+</ul>
+<h2>しないこと</h2>
+<ul>
+<li>利用者のデータを販売しません。</li>
+<li>広告、信用の判断、融資のために、使ったり渡したりしません。</li>
+<li>上に書いた目的と関係のないことに、使ったり渡したりしません。</li>
+</ul>
+<p>Chrome の API から得た情報の利用は、Limited Use（限定的な使用）の要件を含む <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome ウェブストアのユーザーデータ ポリシー</a>に従います。</p>
+<p lang="en">The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<h2>同意と変更</h2>
+<p>初めて使うときに、データの扱いを画面で説明し、同意をいただいてから動きます。やめたいときは、ZEN-NAVI を Chrome から削除してください。内容を変えるときは、このページを更新します。データの扱いが大きく変わるときは、もう一度同意をお願いします。</p>
+<h2>開発者と問い合わせ先</h2>
+<p>開発者：kojira<br>問い合わせ：<a href="https://github.com/kojira/zen-navi/issues">GitHub の Issues</a>（公開の場所なので、個人情報や API キーは書かないでください）</p>
+<h2>クレジット</h2>
+<p>音声合成：ZEN-TTS / リップシンク：ZEN-LipSync（<a href="https://zenryokukikai.com/">https://zenryokukikai.com</a>）</p>
+</body></html>
